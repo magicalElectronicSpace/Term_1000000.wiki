@@ -1,5 +1,5 @@
 # Installation
-## Installing Terminal 1000000 requires you to install Git (if you haven't already). Here is how you install git on Debian based systems:
+### Installing Terminal 1000000 requires you to install Git (if you haven't already). Here is how you install git on Debian based systems:
 sudo apt install git
 ## Cloning a GitHub repository
 When you install Terminal 1000000, you are cloning a GitHub repository. Here is how to do this:
