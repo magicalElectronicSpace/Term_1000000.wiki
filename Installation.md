@@ -8,4 +8,18 @@ git clone https://github.com/sebastian7721/terminal1000000.git
 
 There you go! One Terminal 1000000 for you!
 
+
+## Running the program
+This is a python program, so you will use python3 to run it:
+python3 ./terminal1000000
+It should return something like this:
+Magical Electronic City (MEC) Terminal 1000000 SHELL version 0.1 launched 2024-12-22 at 14:08:33.
+=================================================================================================
+atoe 445 
+
+
+If it doesn't, you must be using an older version of python. This must be ran with Python 3.10+
+
+
 [Home](https://github.com/sebastian7721/terminal1000000/wiki)
+
