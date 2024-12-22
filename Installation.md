@@ -7,3 +7,5 @@ When you install Terminal 1000000, you are cloning a GitHub repository. Here is 
 git clone https://github.com/sebastian7721/terminal1000000.git
 
 There you go! One Terminal 1000000 for you!
+
+[Home](https://github.com/sebastian7721/terminal1000000/wiki)
