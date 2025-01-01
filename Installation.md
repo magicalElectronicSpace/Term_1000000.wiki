@@ -15,7 +15,7 @@ There you go! One Terminal 1000000 for you!
 This is a python program, so you will use python3 to run it:
 
 
-python3 ./terminal1000000
+python3 ./Terminal_1000000
 It should return something like this:
 
 
